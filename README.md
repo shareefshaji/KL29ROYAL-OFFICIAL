@@ -43,7 +43,7 @@
 </p>
 
 ## 🐍 Snake Game
-<img src="https://raw.githubusercontent.com/shareefshaji/KL29ROYAL-OFFICIAL/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/shareefshaji/shareefshaji/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 ## 📫 Connect With Me
 <p align="center">
