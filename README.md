@@ -34,7 +34,7 @@
 
 ## 📫 Connect With Me
 - GitHub: [@shareefshaji](https://github.com/shareefshaji)
-- Telegram: *(add your link)*
-- Instagram: *(add your link)*
+- Telegram: *@shareefshaji786*
+- Instagram: *muhammed_shareef_s*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
