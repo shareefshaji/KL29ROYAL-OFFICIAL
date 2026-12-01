@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=KL29%20ROYAL&fontSize=60&animation=fadeIn&fontAlignY=38" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=1C71FA&size=22&center=true&vCenter=true&width=520&lines=Hi+%F0%9F%91%8B+I'm+KL29+ROYAL;Scripter+%26+App+Developer;Sketchware+Pro+%7C+Telegram+Bots+%7C+JavaScript;Kayamkulam+%E2%9D%A4%EF%B8%8F+Living+in+Saudi+Arabia">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=1C71FA&size=22&center=true&vCenter=true&width=520&lines=Hi+%F0%9F%91%8B+I'm+KL29+ROYAL;Scripter+%26+App+Developer;          Sketchware+Pro+%7C+Telegram+Bots+%7C+JavaScript;Kayamkulam+%E2%9D%A4%EF%B8%8F+Living+in+Saudi+Arabia">
 </p>
 
 <p align="center">
